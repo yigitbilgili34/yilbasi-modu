@@ -56,4 +56,4 @@ public class ModBlocks {
     public static final DeferredBlock<Block> SIGN_R2_C6 = decor("sign_r2_c6", 15);
     public static final DeferredBlock<Block> SIGN_R2_C7 = decor("sign_r2_c7", 15);
     public static final DeferredBlock<Block> SIGN_R2_C8 = decor("sign_r2_c8", 15);
-}
+    public static final DeferredBlock<Block> MERRY_CHRISTMAS_SIGN = decor("merry_christmas_sign", 12);
