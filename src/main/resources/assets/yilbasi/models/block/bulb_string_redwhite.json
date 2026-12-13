@@ -1,0 +1,41 @@
+{
+ "render_type": "minecraft:translucent",
+ "textures": {
+  "particle": "yilbasi:block/bulb_string_redwhite",
+  "tex": "yilbasi:block/bulb_string_redwhite"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#tex"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#tex"
+    }
+   }
+  }
+ ]
+}
