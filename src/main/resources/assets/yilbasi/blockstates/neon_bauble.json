@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "yilbasi:block/neon_bauble"
+  },
+  "facing=east": {
+   "model": "yilbasi:block/neon_bauble",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "yilbasi:block/neon_bauble",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "yilbasi:block/neon_bauble",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "yilbasi:block/neon_bauble",
+   "x": 90
+  },
+  "facing=down": {
+   "model": "yilbasi:block/neon_bauble",
+   "x": 270
+  }
+ }
+}

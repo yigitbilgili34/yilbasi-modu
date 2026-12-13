@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "yilbasi:block/bulb_string_warm"
+  },
+  "facing=east": {
+   "model": "yilbasi:block/bulb_string_warm",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "yilbasi:block/bulb_string_warm",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "yilbasi:block/bulb_string_warm",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "yilbasi:block/bulb_string_warm",
+   "x": 90
+  },
+  "facing=down": {
+   "model": "yilbasi:block/bulb_string_warm",
+   "x": 270
+  }
+ }
+}

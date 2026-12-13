@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "yilbasi:block/icicle_lights_blue"
+  },
+  "facing=east": {
+   "model": "yilbasi:block/icicle_lights_blue",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "yilbasi:block/icicle_lights_blue",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "yilbasi:block/icicle_lights_blue",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "yilbasi:block/icicle_lights_blue",
+   "x": 90
+  },
+  "facing=down": {
+   "model": "yilbasi:block/icicle_lights_blue",
+   "x": 270
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "yilbasi:block/star_curtain"
+  },
+  "facing=east": {
+   "model": "yilbasi:block/star_curtain",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "yilbasi:block/star_curtain",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "yilbasi:block/star_curtain",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "yilbasi:block/star_curtain",
+   "x": 90
+  },
+  "facing=down": {
+   "model": "yilbasi:block/star_curtain",
+   "x": 270
+  }
+ }
+}
