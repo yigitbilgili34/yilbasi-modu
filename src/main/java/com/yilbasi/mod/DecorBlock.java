@@ -1,6 +1,5 @@
 package com.yilbasi.mod;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -15,7 +14,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /** Duvara, tavana veya zemine yapışan ince panel (1 piksel kalınlık). */
 public class DecorBlock extends Block {
-    public static final MapCodec<DecorBlock> CODEC = simpleCodec(DecorBlock::new);
     public static final EnumProperty<Direction> FACING = BlockStateProperties.FACING;
 
     private static final VoxelShape NORTH = Block.box(0, 0, 15, 16, 16, 16);
@@ -28,11 +26,6 @@ public class DecorBlock extends Block {
     public DecorBlock(Properties properties) {
         super(properties);
         registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH));
-    }
-
-    @Override
-    protected MapCodec<? extends Block> codec() {
-        return CODEC;
     }
 
     @Override
