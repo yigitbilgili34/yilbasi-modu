@@ -18,7 +18,7 @@ public class ModBlocks {
 
     private static DeferredBlock<Block> decor(String name, int light) {
         DeferredBlock<Block> block = BLOCKS.registerBlock(name, DecorBlock::new,
-                BlockBehaviour.Properties.of()
+                 props -> props
                         .noCollision()
                         .noOcclusion()
                         .instabreak()
